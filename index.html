@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0d0d" />
+
+  <title>Автосервис Joker — онлайн-запись на ремонт авто в Пензе</title>
+  <meta name="description" content="Автосервис Joker в Пензе: онлайн-запись на ремонт двигателя, подвески, ходовой и электрики. Оставьте марку, модель и проблему — заявка сразу придёт мастеру. ул. Долгорукова, 76." />
+  <meta name="keywords" content="автосервис Пенза, ремонт авто Пенза, онлайн запись автосервис, Joker, ремонт двигателя, замена масла, ремонт подвески" />
+  <meta name="author" content="Автосервис Joker" />
+  <link rel="canonical" href="https://joker-auto.example/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Автосервис Joker — онлайн-запись на ремонт авто" />
+  <meta property="og:description" content="Оставьте марку, модель и симптомы — заявка сразу придёт мастеру. Ремонт авто в Пензе, ул. Долгорукова, 76." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- SEO: структурированные данные о компании -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Автосервис Joker",
+    "image": "",
+    "telephone": "+79003163489",
+    "priceRange": "₽₽",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Долгорукова, 76",
+      "addressLocality": "Пенза",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 53.220735,
+      "longitude": 45.049416
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "url": "https://joker-auto.example/"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <span class="logo__icon">JK</span>
+        <span class="logo__text">Автосервис <strong>Joker</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#advantages" class="nav__link">Преимущества</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#booking" class="nav__link">Запись</a>
+        <a href="#location" class="nav__link">Адрес</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <a href="tel:+79003163489" class="header__phone">+7 (900) 316-34-89</a>
+
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <span class="hero__badge">Онлайн-запись 24/7</span>
+        <h1 class="hero__title">Автосервис <span class="accent">Joker</span></h1>
+        <p class="hero__subtitle">
+          Оставьте марку, модель и проблему — заявка сразу придёт мастеру.
+          Запишитесь на ремонт за минуту, без звонков и очередей.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+          <a href="tel:+79003163489" class="btn btn--ghost">Позвонить</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>5.0</strong><span>рейтинг клиентов</span></li>
+          <li><strong>5 мин</strong><span>среднее время ответа</span></li>
+          <li><strong>11+</strong><span>видов работ</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="section section--about reveal" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">О компании</span>
+          <h2 class="section__title">Ремонт без лишних слов и переплат</h2>
+        </div>
+        <div class="about__grid">
+          <p class="about__lead">
+            <strong>Joker</strong> — автосервис в Пензе для тех, кто ценит своё время.
+            Мы взяли привычный ремонт авто и сделали его прозрачным: вы оставляете
+            заявку онлайн, описываете симптомы, а мастер заранее понимает, что с машиной,
+            и готовится к вашему приезду.
+          </p>
+          <p class="about__text">
+            Диагностируем честно, называем цену до начала работ и не навязываем лишнего.
+            От замены масла до ремонта двигателя и сварочных работ — всё в одном месте,
+            аккуратно и в срок.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="section section--advantages reveal" id="advantages">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Почему мы</span>
+          <h2 class="section__title">Преимущества Joker</h2>
+        </div>
+        <div class="advantages__grid">
+          <article class="advantage">
+            <div class="advantage__icon">⚡</div>
+            <h3>Быстрый ответ</h3>
+            <p>Отвечаем на заявку в среднем за 5 минут и сразу согласуем удобное время.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__icon">💬</div>
+            <h3>Онлайн-запись</h3>
+            <p>Указываете марку, модель и проблему — заявка моментально попадает к мастеру.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__icon">🛠️</div>
+            <h3>Полный цикл работ</h3>
+            <p>Двигатель, подвеска, электрика, выхлоп, сварка — не нужно ездить по разным сервисам.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__icon">₽</div>
+            <h3>Честные цены</h3>
+            <p>Называем стоимость до начала ремонта. Без скрытых доплат и навязанных услуг.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__icon">⭐</div>
+            <h3>Рейтинг 5.0</h3>
+            <p>Нам доверяют постоянные клиенты и рекомендуют друзьям.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__icon">📍</div>
+            <h3>Удобное расположение</h3>
+            <p>Находимся в Пензе на ул. Долгорукова, 76. Гараж 267.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ И ЦЕНЫ -->
+    <section class="section section--services reveal" id="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Услуги и цены</span>
+          <h2 class="section__title">Что мы делаем</h2>
+          <p class="section__note">Цены ориентировочные. Точную стоимость назовём после диагностики.</p>
+        </div>
+        <div class="services__grid" id="servicesGrid">
+          <!-- карточки услуг рендерятся из script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ОСТАВИТЬ ЗАЯВКУ -->
+    <section class="section section--booking reveal" id="booking">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Онлайн-запись</span>
+          <h2 class="section__title">Оставить заявку</h2>
+          <p class="section__note">Заполните форму — менеджер свяжется с вами и подтвердит время.</p>
+        </div>
+
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="form__field">
+              <label for="phone">Телефон *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.ru" />
+            </div>
+            <div class="form__field">
+              <label for="service">Услуга</label>
+              <select id="service" name="service">
+                <option value="">Выберите услугу</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label for="brand">Марка авто</label>
+              <select id="brand" name="brand">
+                <option value="">Выберите марку</option>
+              </select>
+              <input type="text" id="brandManual" name="brandManual" class="manual-input hidden" placeholder="Введите марку вручную" />
+            </div>
+            <div class="form__field">
+              <label for="model">Модель</label>
+              <select id="model" name="model" disabled>
+                <option value="">Сначала выберите марку</option>
+              </select>
+              <input type="text" id="modelManual" name="modelManual" class="manual-input hidden" placeholder="Введите модель вручную" />
+            </div>
+          </div>
+
+          <div class="form__field">
+            <label for="comment">Комментарий / симптомы</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Опишите, что беспокоит: стук, шум, индикатор на панели и т.д."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+
+          <p class="form__success hidden" id="formSuccess">
+            ✅ Спасибо! Мы свяжемся с вами в ближайшее время.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- АДРЕС -->
+    <section class="section section--location reveal" id="location">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Как нас найти</span>
+          <h2 class="section__title">Адрес и время работы</h2>
+        </div>
+        <div class="location__grid">
+          <div class="location__info">
+            <div class="location__item">
+              <span class="location__label">Адрес</span>
+              <span class="location__value">ул. Долгорукова, 76, Пенза · Гараж 267</span>
+            </div>
+            <div class="location__item">
+              <span class="location__label">Время работы</span>
+              <span class="location__value">Пн–Пт: 09:00 – 18:00<br />Сб, Вс: выходной</span>
+            </div>
+            <div class="location__item">
+              <span class="location__label">Телефон</span>
+              <a href="tel:+79003163489" class="location__value location__link">+7 (900) 316-34-89</a>
+            </div>
+            <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+          </div>
+          <div class="location__map">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?ll=45.049416%2C53.220735&z=17&pt=45.049416,53.220735,pm2rdm"
+              title="Автосервис Joker на карте — ул. Долгорукова, 76, Пенза"
+              loading="lazy"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СВЯЗЬ -->
+    <section class="section section--contacts reveal" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Связь</span>
+          <h2 class="section__title">Свяжитесь с нами</h2>
+        </div>
+        <div class="contacts__grid">
+          <a href="tel:+79003163489" class="contact-card">
+            <span class="contact-card__icon">📞</span>
+            <span class="contact-card__label">Телефон</span>
+            <span class="contact-card__value">+7 (900) 316-34-89</span>
+          </a>
+          <a href="https://vk.com/joker58ru" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-card__icon">💙</span>
+            <span class="contact-card__label">ВКонтакте</span>
+            <span class="contact-card__value">vk.com/joker58ru</span>
+          </a>
+          <a href="mailto:XXX" class="contact-card">
+            <span class="contact-card__icon">✉️</span>
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">XXX</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#hero" class="logo logo--footer">
+          <span class="logo__icon">JK</span>
+          <span class="logo__text">Автосервис <strong>Joker</strong></span>
+        </a>
+        <p class="footer__tagline">Онлайн-запись на ремонт авто в Пензе.</p>
+      </div>
+      <div class="footer__col">
+        <span class="footer__title">Контакты</span>
+        <a href="tel:+79003163489">+7 (900) 316-34-89</a>
+        <a href="https://vk.com/joker58ru" target="_blank" rel="noopener">vk.com/joker58ru</a>
+        <a href="mailto:XXX">XXX</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__title">Адрес</span>
+        <p>ул. Долгорукова, 76, Пенза</p>
+        <p>Гараж 267</p>
+        <p>Пн–Пт: 09:00 – 18:00</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Автосервис Joker. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
